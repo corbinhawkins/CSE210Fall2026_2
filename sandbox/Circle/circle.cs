@@ -1,3 +1,5 @@
+using System.Runtime.CompilerServices;
+
 class Circle
 {
     private double radius;
@@ -28,3 +30,25 @@ public Circle()
         }
     }
 }
+
+
+
+
+public class Character
+{
+    private int _health = 100;
+
+    public void TakeDamage(int amount)
+    {
+        if (amount > 0)
+        {
+            _health = System.Math.Max(0, _health - amount);
+        }
+    }
+
+    public int GetHealth()
+    {
+        return _health;
+    }
+}
+
