@@ -5,7 +5,7 @@ class Program
     static void Main()
     {
         // Exceeds the requirements: prompts and reflection questions are drawn
-        // without repeats until each pool is used up, even across activity runs.
+        // without repeats until each pool is used up, even after returning to the menu
         Activity[] activities =
         {
             new BreathingActivity(),
