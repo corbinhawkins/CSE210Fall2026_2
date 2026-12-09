@@ -1,16 +1,12 @@
-﻿class Program
+﻿using System;
+
+
+
+class Program
 {
-    static void Main()
+    static void Main(string[] args)
     {
-        Console.WriteLine("Hello Circle");
-
-        Circle myCircle = new Circle(10);
-       
-
-        double area = myCircle.GetArea();
-
-        Console.WriteLine(area);
-   
-   
-   }
+        GoalManager manager = new GoalManager();
+        manager.Start();
+    }
 }
